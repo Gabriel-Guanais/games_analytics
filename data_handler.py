@@ -18,6 +18,8 @@ def basic_stats(df):
         "games_by_genre": df["genre"].value_counts().to_dict() if "genre" in df.columns else {},
         "games_by_platform": df["platform"].value_counts().to_dict() if "platform" in df.columns else {},
         "games_by_year": df["year"].value_counts().sort_index().to_dict()
+        
+    #Sort_index order from largest to smallest, to dic transforms value into dictionary
     }
     return stats
 
